@@ -1,0 +1,60 @@
+.App {
+  text-align: center;
+}
+
+.carousel-caption{
+  background: rgba(14, 13, 13, 0.788);
+  padding: 1rem;
+  border-radius: 10px;
+}
+
+#formReserver{
+  padding: 30px;
+  /* background-color: #f9f9f9; */
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+#boutton{
+  background-color: white;
+}
+#boutton:hover{
+  background-color: #0d6efd;
+  color: white;
+}
+.app{
+  background-color: #f8f9fa;
+  color: #212529;
+  min-height: 100vh;
+}
+.app-dark-mode{
+  background-color: #121212;
+  color: #ffffff;
+}
+
+
+/* Style pour les étapes de réservation */
+.step-box{
+  background: linear-gradient(135deg,#5b247a,#1bcedf);
+  border: none;
+  padding: 20px;
+  border-radius: 12px;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+  cursor: pointer;
+  color: white;
+}
+/* .steps-wrapper .step-box:hover{
+  opacity: 0.4;
+  transform: scale(1.05);
+} */
+.step-box:hover{
+  opacity: 1 !important;
+  transform: scale(1.05);
+  z-index: 2;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+.gradiant-text{
+  background: linear-gradient(90deg,#f12711,#f5af19);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}

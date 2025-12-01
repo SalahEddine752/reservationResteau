@@ -1,0 +1,11 @@
+/* Style  pour les elements de navbar */
+#L1,#L2,#L3,#L4{
+  color: white;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+#L1.active ,#L2.active,#L3.active, #L4.active{
+  color: #ffc107 !important;
+  font-weight: bold;
+  border-bottom: 2px solid #ffc107;
+}
